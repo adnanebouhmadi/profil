@@ -1,0 +1,1 @@
+welcome into page 2 <?php echo $nom?>
